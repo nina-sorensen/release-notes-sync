@@ -1,2 +1,2 @@
 # release-notes-sync
-Keep changelog entries in sync with release issues
+Keep change log entries in sync with release issues
