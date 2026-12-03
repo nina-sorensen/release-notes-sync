@@ -15,4 +15,4 @@ def entries(issues):
 
 
 if __name__ == "__main__":
-    print("\n".join(entries(fetch_issues("nina-sorensen", "release-notes-sync"))))
+    print("\n".join(entries(fetch_issues("nina-sorensen", "release notes-sync"))))
